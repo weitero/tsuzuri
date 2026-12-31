@@ -30,6 +30,7 @@ export function capitalize(s: string, mode: string): string {
 	const excluded = new Set([
 		'no', //おおのやすまろ（太安万侶）
 		'tsu', //あまつかみ（天つ神）
+		'tu', //あまつかみ（天つ神）
 		'ga', //つるがじょう（鶴ヶ城）
 	]);
 	return s
